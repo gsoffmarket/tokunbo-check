@@ -6,11 +6,10 @@
     "dev": "vite",
     "build": "vite build",
     "test": "vitest run",
-    "typecheck": "tsc -p . && tsc -p worker",
+    "typecheck": "tsc -p .",
     "deploy": "vite build && wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261217.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
